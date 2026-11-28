@@ -1,0 +1,669 @@
+{
+  "Aqua": {
+    "function": "Solvent / base",
+    "level": "Low concern",
+    "explanation": "Common water-based solvent used to dissolve or disperse other ingredients.",
+    "tags": [],
+    "aliases": [
+      "Water"
+    ]
+  },
+  "Glycerin": {
+    "function": "Humectant",
+    "level": "Low concern",
+    "explanation": "Attracts water and helps maintain moisture in skin or hair formulations.",
+    "tags": [
+      "humectant"
+    ]
+  },
+  "Niacinamide": {
+    "function": "Skin-conditioning ingredient",
+    "level": "Low concern",
+    "explanation": "A form of vitamin B3 used in skincare; tolerance depends on the formulation and user.",
+    "tags": []
+  },
+  "Sodium Lauryl Sulfate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Caution",
+    "explanation": "Effective cleanser that can be drying or irritating for some people, especially with frequent exposure.",
+    "tags": [
+      "drying_surfactant"
+    ],
+    "aliases": [
+      "SLS"
+    ]
+  },
+  "Sodium Laureth Sulfate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Caution",
+    "explanation": "Cleansing and foaming agent; may irritate some users depending on concentration and formulation.",
+    "tags": [
+      "drying_surfactant"
+    ],
+    "aliases": [
+      "SLES"
+    ]
+  },
+  "Cocamidopropyl Betaine": {
+    "function": "Surfactant / foam booster",
+    "level": "Potential concern",
+    "explanation": "Useful cleansing co-surfactant, but some people develop contact allergy or irritation.",
+    "tags": [
+      "potential_allergen"
+    ]
+  },
+  "Fragrance": {
+    "function": "Fragrance",
+    "level": "Caution",
+    "explanation": "Umbrella term for scent ingredients; can trigger irritation or allergic contact dermatitis in susceptible users.",
+    "tags": [
+      "fragrance"
+    ]
+  },
+  "Parfum": {
+    "function": "Fragrance",
+    "level": "Caution",
+    "explanation": "Umbrella term for scent ingredients; can trigger irritation or allergic contact dermatitis in susceptible users.",
+    "tags": [
+      "fragrance"
+    ],
+    "aliases": [
+      "Fragrance"
+    ]
+  },
+  "Citric Acid": {
+    "function": "pH adjuster",
+    "level": "Low concern",
+    "explanation": "Commonly used to adjust product pH; effects depend on final concentration and formulation.",
+    "tags": []
+  },
+  "Sodium Benzoate": {
+    "function": "Preservative",
+    "level": "Low concern",
+    "explanation": "Preservative used to limit microbial growth; permitted use depends on applicable regulations and concentration.",
+    "tags": []
+  },
+  "Phenoxyethanol": {
+    "function": "Preservative",
+    "level": "Low concern",
+    "explanation": "Common preservative with regulated use limits; assess the finished formulation, not the name alone.",
+    "tags": []
+  },
+  "Dimethicone": {
+    "function": "Skin/hair conditioning agent",
+    "level": "Low concern",
+    "explanation": "Silicone that can improve slip and reduce moisture loss or friction.",
+    "tags": [],
+    "aliases": [
+      "Polydimethylsiloxane"
+    ]
+  },
+  "Panthenol": {
+    "function": "Humectant / conditioning agent",
+    "level": "Low concern",
+    "explanation": "Pro-vitamin B5 derivative used for conditioning skin and hair.",
+    "tags": []
+  },
+  "Salicylic Acid": {
+    "function": "Exfoliating / keratolytic agent",
+    "level": "Caution",
+    "explanation": "Can help with clogged pores but may cause dryness or irritation; concentration, product type and directions matter.",
+    "tags": [],
+    "aliases": [
+      "2-Hydroxybenzoic Acid"
+    ]
+  },
+  "Alcohol Denat.": {
+    "function": "Solvent",
+    "level": "Caution",
+    "explanation": "Can improve texture and drying time but may be drying or irritating in some leave-on products.",
+    "tags": [],
+    "aliases": [
+      "Denatured Alcohol"
+    ]
+  },
+  "Isopropyl Alcohol": {
+    "function": "Solvent",
+    "level": "Caution",
+    "explanation": "Solvent that may be drying or irritating depending on concentration and exposure.",
+    "tags": []
+  },
+  "Sodium Chloride": {
+    "function": "Viscosity adjuster",
+    "level": "Low concern",
+    "explanation": "Common salt used to adjust thickness in some cleansers and shampoos.",
+    "tags": []
+  },
+  "Urea": {
+    "function": "Humectant / skin-conditioning agent",
+    "level": "Low concern",
+    "explanation": "Helps hydrate skin; higher-strength products can have different effects and directions.",
+    "tags": []
+  },
+  "Shea Butter": {
+    "function": "Emollient",
+    "level": "Low concern",
+    "explanation": "Softening ingredient that helps reduce moisture loss; individual tolerance varies.",
+    "tags": []
+  },
+  "Petrolatum": {
+    "function": "Occlusive",
+    "level": "Low concern",
+    "explanation": "Forms a protective barrier that reduces water loss from skin.",
+    "tags": []
+  },
+  "Retinol": {
+    "function": "Retinoid / skin-conditioning ingredient",
+    "level": "Caution",
+    "explanation": "Can cause dryness, peeling and irritation. Follow product directions; pregnancy-related precautions should be discussed with a clinician.",
+    "tags": []
+  },
+  "Benzoyl Peroxide": {
+    "function": "Acne treatment active",
+    "level": "Caution",
+    "explanation": "Can irritate and dry skin and bleach fabrics; use according to product directions.",
+    "tags": []
+  },
+  "Zinc Oxide": {
+    "function": "UV filter / skin protectant",
+    "level": "Low concern",
+    "explanation": "Mineral UV filter used in sunscreens; protection depends on the complete tested formulation.",
+    "tags": []
+  },
+  "Titanium Dioxide": {
+    "function": "UV filter / pigment",
+    "level": "Low concern",
+    "explanation": "Used as a UV filter or pigment; sunscreen performance depends on the complete formulation and testing.",
+    "tags": []
+  },
+  "Avobenzone": {
+    "function": "UV filter",
+    "level": "Low concern",
+    "explanation": "UVA filter used in sunscreen formulations; product protection depends on the complete formulation and testing.",
+    "tags": []
+  },
+  "Octocrylene": {
+    "function": "UV filter",
+    "level": "Caution",
+    "explanation": "UV filter; some individuals may experience sensitivity. Assess the complete sunscreen formulation.",
+    "tags": []
+  },
+  "Tea Tree Oil": {
+    "function": "Fragrance / skin-conditioning oil",
+    "level": "Caution",
+    "explanation": "Can cause irritation or allergic contact dermatitis, especially when oxidized or used undiluted.",
+    "tags": [
+      "potential_allergen"
+    ]
+  },
+  "Limonene": {
+    "function": "Fragrance component",
+    "level": "Caution",
+    "explanation": "Fragrance allergen for some people, particularly after oxidation.",
+    "tags": [
+      "fragrance",
+      "potential_allergen"
+    ]
+  },
+  "Linalool": {
+    "function": "Fragrance component",
+    "level": "Caution",
+    "explanation": "Fragrance allergen for some people, particularly after oxidation.",
+    "tags": [
+      "fragrance",
+      "potential_allergen"
+    ]
+  },
+  "Methylisothiazolinone": {
+    "function": "Preservative",
+    "level": "Potential concern",
+    "explanation": "Known contact allergen for some people; restrictions differ by product type and jurisdiction.",
+    "tags": [
+      "potential_allergen"
+    ],
+    "aliases": [
+      "MI",
+      "MIT"
+    ]
+  },
+  "Piroctone Olamine": {
+    "function": "Anti-dandruff active / preservative",
+    "level": "Context dependent",
+    "explanation": "Used in some rinse-off hair products to help manage dandruff; also has preservative functions in some regulatory inventories. The ingredient name alone does not reveal concentration or product effectiveness.",
+    "tags": [
+      "anti_dandruff_active"
+    ],
+    "aliases": [
+      "Piroctone-Olamine"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion.",
+    "references": [
+      {
+        "name": "COSMILE Europe ingredient profile",
+        "url": "https://cosmileeurope.eu/inci/detail/11818/piroctone-olamine",
+        "supports": "Cosmetic functions and common product use."
+      }
+    ]
+  },
+  "Climbazole": {
+    "function": "Anti-dandruff active / antimicrobial",
+    "level": "Context dependent",
+    "explanation": "Used as an anti-seborrhoeic active in some anti-dandruff shampoos and has antimicrobial/preservative functions. Permitted uses and limits vary by jurisdiction and product type; check local rules.",
+    "tags": [
+      "anti_dandruff_active"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion.",
+    "references": [
+      {
+        "name": "European Commission Scientific Committee on Consumer Safety (SCCS) addendum",
+        "url": "https://health.ec.europa.eu/system/files/2021-08/sccs_o_220_0.pdf",
+        "supports": "EU scientific assessment and product-category-specific exposure discussion; not a substitute for checking current local rules."
+      }
+    ]
+  },
+  "Disodium Laureth Sulfosuccinate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Low concern",
+    "explanation": "Cleansing surfactant used to help remove oils and soil. Mildness depends on the full surfactant blend, concentration and exposure.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Cocamide MEA": {
+    "function": "Surfactant / foam booster / viscosity aid",
+    "level": "Low concern",
+    "explanation": "Used to support cleansing, foam and product texture. Assess the complete formula rather than inferring mildness from one ingredient.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Disodium Cocoyl Glutamate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Low concern",
+    "explanation": "Cleansing surfactant derived from fatty-acid and amino-acid chemistry; formulation and concentration affect skin feel.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Sodium Lauryl Sulfoacetate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Low concern",
+    "explanation": "Cleansing and foaming surfactant. It is chemically distinct from sodium lauryl sulfate; do not treat the names as interchangeable.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Sodium Cocoyl Isethionate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Low concern",
+    "explanation": "Cleansing surfactant used in syndet bars and liquid cleansers; overall mildness depends on the formula.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Sodium Lauroyl Sarcosinate": {
+    "function": "Anionic surfactant / cleanser",
+    "level": "Low concern",
+    "explanation": "Cleansing and foaming surfactant; tolerance depends on concentration and the complete formulation.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Glycol Stearate": {
+    "function": "Opacifier / emollient / viscosity aid",
+    "level": "Low concern",
+    "explanation": "Used to add opacity, pearlescence and texture; may also contribute emollient feel.",
+    "tags": [
+      "emollient"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Dimethiconol": {
+    "function": "Hair-conditioning silicone",
+    "level": "Low concern",
+    "explanation": "Silicone conditioning agent that can improve slip, smoothness and feel on hair.",
+    "tags": [
+      "conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Polyquaternium-7": {
+    "function": "Hair-conditioning polymer",
+    "level": "Low concern",
+    "explanation": "Cationic conditioning polymer used to improve wet combing, feel and manageability.",
+    "tags": [
+      "conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Polyquaternium-10": {
+    "function": "Hair-conditioning polymer",
+    "level": "Low concern",
+    "explanation": "Cellulose-derived cationic polymer used for conditioning, slip and manageability.",
+    "tags": [
+      "conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Acrylates Copolymer": {
+    "function": "Film former / rheology modifier",
+    "level": "Low concern",
+    "explanation": "A broad polymer name used for film formation, texture or product stability; exact role depends on polymer grade and formula.",
+    "tags": [
+      "film_former"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Carbomer": {
+    "function": "Thickener / gel former",
+    "level": "Low concern",
+    "explanation": "Polymeric thickener used to build viscosity and stabilize gels; often neutralized to develop its texture.",
+    "tags": [
+      "thickener"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Hydroxypropyl Methylcellulose": {
+    "function": "Thickener / film former",
+    "level": "Low concern",
+    "explanation": "Cellulose-derived polymer used to thicken, stabilize and form films.",
+    "tags": [
+      "thickener"
+    ],
+    "aliases": [
+      "HPMC"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Trisodium Ethylenediamine Disuccinate": {
+    "function": "Chelating agent",
+    "level": "Low concern",
+    "explanation": "Binds trace metal ions to support formula stability and preservative performance.",
+    "tags": [
+      "chelating_agent"
+    ],
+    "aliases": [
+      "Trisodium EDDS"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Tocopheryl Acetate": {
+    "function": "Antioxidant / skin-conditioning agent",
+    "level": "Low concern",
+    "explanation": "Vitamin E ester used as an antioxidant and skin-conditioning ingredient; its presence does not establish a clinical benefit in the finished product.",
+    "tags": [
+      "antioxidant"
+    ],
+    "aliases": [
+      "Vitamin E Acetate"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Undecylenoyl Glycine": {
+    "function": "Skin-conditioning / sebum-care ingredient",
+    "level": "Context dependent",
+    "explanation": "Used in some cosmetic formulations for skin-conditioning or sebum-care positioning. Product-specific efficacy cannot be inferred from the INCI name alone.",
+    "tags": [
+      "skin_conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Capryloyl Glycine": {
+    "function": "Skin-conditioning / sebum-care ingredient",
+    "level": "Context dependent",
+    "explanation": "Used in some formulations for skin-conditioning and sebum-care functions; effects depend on the finished product.",
+    "tags": [
+      "skin_conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "PEG-45M": {
+    "function": "Rheology modifier / thickener",
+    "level": "Low concern",
+    "explanation": "Polyethylene glycol polymer used to adjust viscosity and texture.",
+    "tags": [
+      "thickener"
+    ],
+    "aliases": [
+      "PEG 45M"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "TEA-Dodecylbenzenesulfonate": {
+    "function": "Anionic surfactant",
+    "level": "Context dependent",
+    "explanation": "Surfactant used for cleansing or emulsifying functions. Verify the exact label spelling and assess the full formula.",
+    "tags": [
+      "surfactant"
+    ],
+    "aliases": [
+      "Triethanolamine Dodecylbenzenesulfonate"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Sodium Hydroxide": {
+    "function": "pH adjuster",
+    "level": "Low concern",
+    "explanation": "Used to adjust product pH. The finished product's pH and concentration matter; the ingredient name alone does not indicate caustic exposure.",
+    "tags": [
+      "ph_adjuster"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Cetyl Alcohol": {
+    "function": "Fatty alcohol / emollient / thickener",
+    "level": "Low concern",
+    "explanation": "Fatty alcohol used to soften, thicken and stabilize emulsions; it is not the same as drying ethanol.",
+    "tags": [
+      "emollient"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Cetearyl Alcohol": {
+    "function": "Fatty alcohol / emollient / emulsifier",
+    "level": "Low concern",
+    "explanation": "Mixture of fatty alcohols used to soften, thicken and stabilize creams and conditioners.",
+    "tags": [
+      "emollient"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Stearic Acid": {
+    "function": "Fatty acid / emollient / structuring agent",
+    "level": "Low concern",
+    "explanation": "Used to structure emulsions and contribute emollient feel.",
+    "tags": [
+      "emollient"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Caprylic/Capric Triglyceride": {
+    "function": "Emollient",
+    "level": "Low concern",
+    "explanation": "Light emollient used to soften skin and improve product spreadability.",
+    "tags": [
+      "emollient"
+    ],
+    "aliases": [
+      "Caprylic Capric Triglyceride"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Allantoin": {
+    "function": "Skin-conditioning agent",
+    "level": "Low concern",
+    "explanation": "Used to condition skin and support a soothing product profile; finished-product performance varies.",
+    "tags": [
+      "skin_conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Betaine": {
+    "function": "Humectant / skin-conditioning agent",
+    "level": "Low concern",
+    "explanation": "Osmolyte used as a humectant and conditioning ingredient in personal-care formulas.",
+    "tags": [
+      "humectant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Sodium Hyaluronate": {
+    "function": "Humectant",
+    "level": "Low concern",
+    "explanation": "Hyaluronic-acid salt used to bind water and condition skin; hydration depends on the formulation.",
+    "tags": [
+      "humectant"
+    ],
+    "aliases": [
+      "Hyaluronic Acid Sodium Salt"
+    ],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Hydrolyzed Wheat Protein": {
+    "function": "Hair-conditioning agent",
+    "level": "Context dependent",
+    "explanation": "Hydrolyzed protein used for hair conditioning and film formation. Individuals with specific sensitivities should assess their own tolerance.",
+    "tags": [
+      "conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Guar Hydroxypropyltrimonium Chloride": {
+    "function": "Hair-conditioning polymer",
+    "level": "Low concern",
+    "explanation": "Cationic guar polymer used to condition hair and improve combability.",
+    "tags": [
+      "conditioning"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Disodium EDTA": {
+    "function": "Chelating agent",
+    "level": "Low concern",
+    "explanation": "Binds metal ions to help maintain formula stability.",
+    "tags": [
+      "chelating_agent"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Potassium Sorbate": {
+    "function": "Preservative",
+    "level": "Low concern",
+    "explanation": "Preservative used to limit microbial growth; permitted use and pH conditions vary by jurisdiction.",
+    "tags": [
+      "preservative"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Ethylhexylglycerin": {
+    "function": "Preservative booster / skin-conditioning agent",
+    "level": "Low concern",
+    "explanation": "Used as a preservative booster and skin-conditioning ingredient.",
+    "tags": [
+      "preservative"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Chlorphenesin": {
+    "function": "Preservative",
+    "level": "Context dependent",
+    "explanation": "Preservative used in cosmetics. Product category, concentration and local regulatory requirements matter.",
+    "tags": [
+      "preservative"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Hydroxyacetophenone": {
+    "function": "Antioxidant / preservative booster",
+    "level": "Low concern",
+    "explanation": "Used as an antioxidant and to support preservation in cosmetic formulations.",
+    "tags": [
+      "antioxidant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Caprylyl Glycol": {
+    "function": "Humectant / emollient / preservative booster",
+    "level": "Low concern",
+    "explanation": "Multifunctional ingredient used for humectant and emollient effects and to support preservation.",
+    "tags": [
+      "humectant"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "PEG-40 Hydrogenated Castor Oil": {
+    "function": "Solubilizer / surfactant",
+    "level": "Low concern",
+    "explanation": "Helps disperse fragrance or oil-soluble ingredients in water-based formulations.",
+    "tags": [
+      "solubilizer"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Polysorbate 20": {
+    "function": "Solubilizer / surfactant",
+    "level": "Low concern",
+    "explanation": "Helps disperse small amounts of oils or fragrance in water-based products.",
+    "tags": [
+      "solubilizer"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Xanthan Gum": {
+    "function": "Thickener / stabilizer",
+    "level": "Low concern",
+    "explanation": "Polysaccharide used to thicken and stabilize formulations.",
+    "tags": [
+      "thickener"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  },
+  "Hydroxyethylcellulose": {
+    "function": "Thickener / film former",
+    "level": "Low concern",
+    "explanation": "Cellulose-derived thickener used to build viscosity and stabilize products.",
+    "tags": [
+      "thickener"
+    ],
+    "aliases": [],
+    "evidence_note": "Typical cosmetic formulation function; not a product-specific safety or efficacy conclusion."
+  }
+}

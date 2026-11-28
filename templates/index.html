@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INCIQ AI | Ingredient Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#"><span class="brand-mark">i</span> INCIQ<span class="brand-ai">AI</span></a>
+    <div class="nav-right"><span class="status-dot"></span> Ingredient intelligence <span class="nav-pill">BETA</span></div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> PERSONAL CARE, DECODED</div>
+      <h1>Know what's inside.<br><em>Know what you apply.</em></h1>
+      <p class="hero-copy">Understand the ingredients in your shampoos, skincare and personal-care products with clear, evidence-aware explanations.</p>
+      <div class="hero-tags"><span>✳ Ingredient purpose</span><span>✳ Potential concerns</span><span>✳ Personal suitability</span></div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div><div class="step-label">01 / PRODUCT ANALYSIS</div><h2>Scan a product label</h2></div>
+        <span class="tiny-note">Images or ingredient text</span>
+      </div>
+      <form id="analyzeForm" enctype="multipart/form-data">
+        <div class="upload-box" id="dropZone">
+          <input type="file" id="product_image" name="product_image" accept="image/*" hidden>
+          <div class="upload-icon">↥</div>
+          <div class="upload-title">Drop your ingredient label here</div>
+          <div class="upload-sub">or <button type="button" class="text-button" id="browseBtn">browse files</button> · PNG, JPG, WEBP · max 8 MB</div>
+          <div id="fileName" class="file-name"></div>
+          {% if not ocr_available %}
+          <div class="ocr-warning">Image OCR is not installed yet. You can still paste the ingredient list below.</div>
+          {% endif %}
+        </div>
+
+        <label class="field-label" for="ingredients">Ingredient list <span>Recommended for best accuracy</span></label>
+        <textarea id="ingredients" name="ingredients" placeholder="Paste ingredients exactly as shown on the packaging. Separate them with commas.&#10;&#10;Example: Aqua, Glycerin, Cocamidopropyl Betaine, Sodium Chloride..."></textarea>
+
+        <div class="profile-grid">
+          <div class="field">
+            <label class="field-label" for="skin_type">Skin type</label>
+            <select id="skin_type" name="skin_type">
+              <option value="">Not specified</option><option>Normal</option><option>Dry</option><option>Oily</option><option>Combination</option><option>Sensitive</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="scalp_type">Scalp type</label>
+            <select id="scalp_type" name="scalp_type">
+              <option value="">Not specified</option><option>Normal</option><option>Dry</option><option>Oily</option><option>Sensitive</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="sensitivities">Known sensitivities <span>Optional, comma-separated</span></label>
+          <input id="sensitivities" name="sensitivities" type="text" placeholder="e.g. fragrance, cocamidopropyl betaine">
+        </div>
+        <button class="primary-btn" id="analyzeBtn" type="submit">Analyze ingredients <span>↗</span></button>
+      </form>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="result-top"><div><div class="step-label">02 / YOUR REPORT</div><h2>Ingredient breakdown</h2></div><button class="secondary-btn" onclick="window.print()">Print report ↗</button></div>
+      <div id="summary" class="summary-card"></div>
+      <div id="recognitionNote" class="disclaimer"></div>
+      <div id="personalNotes"></div>
+      <div class="table-wrap"><table><thead><tr><th>INGREDIENT</th><th>FUNCTION</th><th>ASSESSMENT</th><th>WHY IT MATTERS</th></tr></thead><tbody id="ingredientRows"></tbody></table></div>
+      <div id="unknownBox"></div>
+      <div id="disclaimer" class="disclaimer"></div>
+    </section>
+
+    <section class="compare-section">
+      <div class="step-label">03 / SIDE-BY-SIDE</div><h2>Compare two products</h2>
+      <p class="compare-copy">Paste the ingredient lists from two products to see which recognized ingredients they share and which are different.</p>
+      <div class="compare-grid">
+        <div><label class="field-label">Product A</label><textarea id="compareA" placeholder="Paste product A ingredients..."></textarea></div>
+        <div><label class="field-label">Product B</label><textarea id="compareB" placeholder="Paste product B ingredients..."></textarea></div>
+      </div>
+      <button class="secondary-btn" id="compareBtn">Compare ingredients ↗</button>
+      <div id="compareResults" class="compare-results hidden"></div>
+    </section>
+  </main>
+
+  <footer><span class="brand footer-brand">INCIQ<span class="brand-ai">AI</span></span><span>Built to make ingredient labels easier to understand.</span><span class="footer-disclaimer">Educational information · Not medical advice</span></footer>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
